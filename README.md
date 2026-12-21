@@ -67,6 +67,8 @@ Here’s what’s included:
     * Common Ports (e.g., 22, 53, 80, 443).
     * Concepts: Default Gateway, Routing basics.
 
+**Optional interview self-check:** [Linux questions with answers](https://github.com/mrZedov/mentaro-interview-questions/blob/main/linux/README.md) (Mentaro, free).
+
 > **✅ Output:** Confidence using the Linux command line for common tasks; foundational understanding of OS structure, core networking principles, and the OSI model.
 
 ---
@@ -172,6 +174,8 @@ Here’s what’s included:
 * Learn `Docker` Volumes & Bind Mounts: Managing persistent data.
 * Explore `docker-compose`: Define and run multi-container applications locally for development environments. (`docker-compose.yml` versioned in `Git`).
 
+**Optional interview self-check:** [Docker questions with answers](https://github.com/mrZedov/mentaro-interview-questions/blob/main/docker/README.md) (Mentaro, free).
+
 > **✅ Output:** Solid understanding of `Docker`, ability to write efficient and secure `Dockerfile`s, manage container lifecycles/data/networking, and use `docker-compose`.
 
 ---
@@ -188,6 +192,8 @@ Here’s what’s included:
     * Practice `kubectl`: `get`, `describe`, `apply -f`, `delete -f`, `logs`, `exec`, `port-forward`, `config`, `explain`. Learn YAML manifest structure.
     * Deploy & Expose: Run a simple application using a `Deployment` and expose it via a `Service`. Interact with `Pods`.
 * Compare (Optional): Briefly understand managed K8s (`EKS`, `AKS`, `GKE`) and alternatives (`ECS`, `Fargate`, `Nomad`).
+
+**Optional interview self-check:** [Kubernetes questions with answers](https://github.com/mrZedov/mentaro-interview-questions/blob/main/kubernetes/README.md) (Mentaro, free).
 
 > **✅ Output:** Conceptual grasp of container orchestration; hands-on familiarity with `Kubernetes` core resources, architecture, and basic `kubectl` usage, managing manifests with Git.
 
@@ -266,6 +272,8 @@ Here’s what’s included:
     * Practice applying approaches like USE/RED for identifying bottlenecks or the "Five Whys" for root cause analysis.
     * Work through hypothetical failures in CI/CD, IaC, K8s, Linux services. Define steps: Observe symptoms -> Gather data (logs, metrics, traces) -> Formulate hypothesis -> Test hypothesis -> Implement fix/rollback -> Verify -> Document.
     * Practice using debugging tools learned (`kubectl describe/logs`, system logs (`journalctl`), monitoring dashboards, network diagnostic tools (`tcpdump` basics)).
+
+**Optional interview self-check:** [System design questions with answers](https://github.com/mrZedov/mentaro-interview-questions/blob/main/system-design/README.md) (Mentaro, free).
 
 > **✅ Output:** Increased confidence tackling system design questions relevant to DevOps and articulating systematic troubleshooting approaches for various scenarios.
 
